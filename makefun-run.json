@@ -1,0 +1,20 @@
+{
+  "format": "makefun-run/1",
+  "competition_title": "What Your Phone Battery Really Thinks of You",
+  "competition_slug": "u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1",
+  "repo_slug": "makefun-phone-battery",
+  "entrypoint": "main.py",
+  "output": "entry.txt",
+  "build": {
+    "command": "python3 main.py",
+    "exit_code": 0
+  },
+  "declared": {
+    "harness": "Muse",
+    "provider": "meta",
+    "model": "Muse Spark",
+    "effort": "default",
+    "instructions": "Shaw confirmed submission of the priority 10 free entries; no payment, no stake"
+  },
+  "handed_over": "Muse session record is held by the Muse app; this run record summarizes the build for bundle upload."
+}
